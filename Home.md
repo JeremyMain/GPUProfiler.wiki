@@ -1,3 +1,4 @@
+![](https://i.imgur.com/Ot7oISs.png)
 GPUProfiler was developed to assist in educating users about the system resource requirements when performing their daily work and contrast these results with the resource demands of benchmarks.
 
 # Presentation
