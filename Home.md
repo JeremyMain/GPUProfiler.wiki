@@ -1,6 +1,11 @@
 ![](https://i.imgur.com/Ot7oISs.png)
 GPUProfiler was developed to assist in educating users about the system resource requirements when performing their daily work and contrast these results with the resource demands of benchmarks.
 
+Actual Application Usage
+
+SPEC Viewperf12
+
+
 It is not meant to be an exhaustive tool but rather a small and simple to use tool that does not require manual configuration and collects just enough information to present a meaningful overview of how the resources are consumed to better allocate sufficient resources before attempting to shift to a virtual environment.
 
 The tool is named GPUProfiler because it captures a resource "profile" of the application from a GPU perspective over a  duration where a user would perform their daily work to characterize what system resources are currently in most demand. 
