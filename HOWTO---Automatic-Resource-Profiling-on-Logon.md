@@ -9,7 +9,7 @@ The executable is not signed therefore launch GPUProfiler.exe and the following 
 
 Uncheck the _"Always ask before opening this file"_
 
-# Shortcut creation
+# Shortcut Creation
 Next, right click on GPUProfiler.exe and select _"Create shortcut"_ and then right click the newly created shortcut and select _"Properties"_
 
 In the _"Target:"_ field, add the following arguments after _"GPUProfiler.exe"_
@@ -33,6 +33,8 @@ In the _"Target:"_ field, add the following arguments after _"GPUProfiler.exe"_
 `"-m", Start minimized`
 
 `"-x", Exit after repeat count exhausted`
+
+**NOTE:** The filename will be appended with the repeat count index and timestamp and the **".GPD"** extension.
 
 # Run at Startup
 To enable this shortcut to run at user logon, press `Win+R `to open the _"Run"_ dialog and enter `"shell:startup"` in the _"Open:"_ field.
