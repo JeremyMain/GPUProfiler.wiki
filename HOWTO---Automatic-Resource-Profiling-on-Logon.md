@@ -1,21 +1,33 @@
 Download module and extract to a local or shared drive. Ex. C:\Tool\GPUProfiler.exe
 The executable is not signed therefore launch GPUProfiler.exe and the following dialog box will be displayed:
 
-![GPUProfiler First Launch Security Warning](https://imgur.com/A9m1BjK)
+![GPUProfiler First Launch Security Warning](https://imgur.com/A9m1BjK.png)
 
 Uncheck the "Always ask before opening this file"
 
 Next, right click on GPUProfiler.exe and select "Create shortcut" and then right click the newly created shortcut and select "Properties"
 
-![GPUProfiler Shortcut Properties](https://imgur.com/SR1XCPf)
-
 In the "Target:" field, add the following arguments after "GPUProfiler.exe"
+"-i 1 -d 480 -r 7 -f c:\data\%USERNAME%_%COMPUTERNAME% -t -m -x" 
 
-"-i 1 -d 480 -r 7 -f c:\data\%COMPUTERNAME%_%USERNAME% -t -m -x" 
+![GPUProfiler Shortcut Properties](https://imgur.com/SR1XCPf.png)
+
+Flag options:
+"-i 1", Sample interval = 1 second
+"-d 480", Collection duration = 480 minutes
+"-r 7", Repeat 7 times
+"-f c:\data\%USERNAME%_%COMPUTERNAME%", Output file/path = c:\data\%USERNAME%_%COMPUTERNAME%
+"-t", run from System-Tray
+"-m", Start minimized
+"-x", Exit after repeat count exhausted
+
 
 To enable this shortcut to run at user logon, press Win+R to open the "Run" dialog and enter "shell:startup" in the "Open:" field.
 
-![Run dialog](https://imgur.com/6Hl5Evd)
+![Run dialog](https://imgur.com/6Hl5Evd.png)
+
 
 This will display the folder that contains the programs to run at startup/logon.
-Copy the GPUProfiler shortcut to this folder.
+Copy the GPUProfiler shortcut to this folder. This shortcut will now run at each logon.
+
+NOTE: From GPUProfiler v1.07a handling for logoff and shutdown events will trigger the application to save the in-flight data and stop data collection.
